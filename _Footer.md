@@ -1,1 +1,1 @@
-![](https://www.freepik.es/vector-gratis/plantilla-web-banner-diseno-abstracto-tres-plantillas-encabezado-diseno-color-diferentes-ilustracion-vectorial-moderna_25019055.htm#query=footer&position=20&from_view=keyword&track=sph)
+https://www.freepik.es/vector-gratis/banner-blanco-diseno-patron-semitono-triangulo-azul_8152332.htm#page=2&query=footer&position=9&from_view=keyword&track=sph
