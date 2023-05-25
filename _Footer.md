@@ -1,1 +1,1 @@
-https://www.freepik.es/vector-gratis/banner-blanco-diseno-patron-semitono-triangulo-azul_8152332.htm#page=2&query=footer&position=9&from_view=keyword&track=sph
+![img](https://img.freepik.com/vector-gratis/banner-blanco-diseno-patron-semitono-triangulo-azul_1017-25179.jpg?w=1800&t=st=1685022638~exp=1685023238~hmac=dc6d60668c58fba864a6d3a6ed0439bee7b8bbec8101bc1738cabfecf5fd5224)
